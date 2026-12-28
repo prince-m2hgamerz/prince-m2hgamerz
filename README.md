@@ -78,7 +78,7 @@ const Prince = {
 |:---|:---|
 | 🏗️ **Type** | Full-Stack Product Studio |
 | 📍 **Location** | India — serving clients globally |
-| 🌐 **Website** | [m2hio.in](https://m2hio.in) |
+| 🌐 **Website** | [m2hwebsolution.in](https://m2hwebsolution.in) |
 | 📸 **Instagram** | [@m2hgamerz](https://instagram.com/m2hgamerz) |
 | 🎯 **Focus** | Web Apps · APIs · Automation · AI Tools · Open Source |
 | 🤝 **Status** | Accepting freelance projects & collaborations |
@@ -409,7 +409,7 @@ Q2 2025 Focus:
 
 </div>
 
-📬 **Reach me at:** [m2hgamerz.prince@gmail.com](mailto:m2hgamerz.prince@gmail.com) or [m2hio.in](https://m2hio.in)
+📬 **Reach me at:** [m2hgamerz.prince@gmail.com](mailto:m2hgamerz.prince@gmail.com) or [m2hwebsolution.in](https://m2hwebsolution.in)
 
 ---
 
@@ -441,7 +441,7 @@ Q2 2025 Focus:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/prince-kumar-m2h)
 [![Twitter / X](https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/m2hgamerz)
 [![Instagram](https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/m2hgamerz)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0f0c29?style=for-the-badge&logo=vercel&logoColor=a78bfa)](https://m2hio.in)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0f0c29?style=for-the-badge&logo=vercel&logoColor=a78bfa)](https://m2hwebsolution.in)
 [![GitHub Org](https://img.shields.io/badge/M2H%20Org-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/m2h-web-solution)
 
 </div>
