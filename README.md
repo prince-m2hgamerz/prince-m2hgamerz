@@ -457,3 +457,21 @@ Q2 2025 Focus:
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=140&section=footer&text=Self-taught.%20Still%20learning.%20Shipping%20anyway.&fontSize=16&fontColor=a78bfa&fontAlignY=65" width="100%"/>
 
 </div>
+
+---
+
+## Sponsor & Support
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <h3>Support This Project</h3>
+        <p>If you find <strong>prince-m2hgamerz</strong> helpful, consider supporting ongoing development!</p>
+        <a href="https://paypal.me/m2hgamerz">
+          <img src="https://img.shields.io/badge/Sponsor%20via%20PayPal-paypal.me%2Fm2hgamerz-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Sponsor via PayPal" />
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
